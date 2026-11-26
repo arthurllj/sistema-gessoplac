@@ -10,5 +10,6 @@ urlpatterns = [
     path('sobre/', views.sobre, name='sobre'),
     path('contato/', views.contato, name='contato'),
     path( 'gerar-pdf/', gerar_pdf, name='gerar_pdf'),
+    path('steelframe/', views.steelframe, name='steelframe'),
 ]
 

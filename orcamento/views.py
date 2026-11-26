@@ -563,3 +563,6 @@ def gerar_pdf(request):
     ] = 'filename="orcamento-gessoplac.pdf"'
 
     return response
+
+def steelframe(request):
+    return render(request, 'steelframe.html')
